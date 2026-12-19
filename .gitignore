@@ -1,6 +1,6 @@
 # --- Büyük veri setleri ---
 CATS_DOGS/
-
+CATS_DOGS_bad/
 # --- Eğitilmiş model dosyaları ---
 *.keras
 *.h5
