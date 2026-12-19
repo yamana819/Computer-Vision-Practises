@@ -1,0 +1,36 @@
+# --- Büyük veri setleri ---
+CATS_DOGS/
+
+# --- Eğitilmiş model dosyaları ---
+*.keras
+*.h5
+*.hdf5
+*.pt
+*.pth
+*.onnx
+*.ckpt
+*.pb
+*.tflite
+saved_model/
+checkpoints/
+
+# --- Jupyter ---
+.ipynb_checkpoints/
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+.env
+
+# --- Editör / IDE ---
+.vscode/
+.idea/
+tempCodeRunnerFile.py
+
+# --- İşletim sistemi ---
+.DS_Store
+Thumbs.db
+*~
