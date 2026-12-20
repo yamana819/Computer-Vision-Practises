@@ -1,0 +1,8 @@
+numpy
+matplotlib
+pillow
+# contrib build is needed for cv2.legacy trackers in 05-object-tracking
+opencv-contrib-python
+scikit-learn
+tensorflow
+jupyter

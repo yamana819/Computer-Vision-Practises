@@ -1,4 +1,5 @@
-# --- Büyük veri setleri ---
+# --- Kurs verileri ve büyük veri setleri (README'ye bakın) ---
+data/
 CATS_DOGS/
 CATS_DOGS_bad/
 # --- Eğitilmiş model dosyaları ---
